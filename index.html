@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ec">
+  <meta name="description" content="Practice German noun genders with 300 shuffled nouns and optional English translations.">
+  <title>Artikelquiz · der, die, das</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="nouns.js" defer></script>
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <h1 lang="de">Artikelquiz<span>.</span></h1>
+      <span class="deck-label" id="deck-label"></span>
+    </header>
+
+    <section class="quiz" aria-label="German article quiz">
+      <div class="card">
+        <div class="card-top">
+          <span>Which article fits?</span>
+          <span id="level" aria-label="Approximate vocabulary level"></span>
+        </div>
+        <h2 id="noun" lang="de" tabindex="-1"></h2>
+        <div class="hint">
+          <button type="button" class="translation-button" aria-expanded="false" aria-controls="translation">
+            Show translation
+          </button>
+          <span id="translation" hidden></span>
+        </div>
+      </div>
+
+      <div class="answers" role="group" aria-label="Articles">
+        <button type="button" data-article="der"><span lang="de">der</span><kbd aria-hidden="true">1</kbd></button>
+        <button type="button" data-article="die"><span lang="de">die</span><kbd aria-hidden="true">2</kbd></button>
+        <button type="button" data-article="das"><span lang="de">das</span><kbd aria-hidden="true">3</kbd></button>
+      </div>
+
+      <div class="result-row">
+        <p id="feedback" role="status"></p>
+        <button type="button" id="next" hidden>Next noun <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+    <noscript>Enable JavaScript to play the quiz.</noscript>
+  </main>
+</body>
+</html>
