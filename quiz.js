@@ -68,7 +68,7 @@ function checkAnswer(article) {
   explanation.textContent = current.explanation;
   explanation.hidden = false;
   nextButton.hidden = false;
-  nextButton.focus();
+  nextButton.focus({ preventScroll: true });
 }
 
 translationButton.addEventListener('click', () => {
@@ -87,10 +87,14 @@ nextButton.addEventListener('click', () => nextNoun({ moveFocus: true }));
 document.addEventListener('keydown', (event) => {
   if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.repeat) return;
 
-  const button = answerButtons[Number(event.key) - 1];
+  if (answered && event.key === 'ArrowRight') {
+    event.preventDefault();
+    nextButton.click();
+  }
+
   if (!answered && ['1', '2', '3'].includes(event.key)) {
     event.preventDefault();
-    button.click();
+    answerButtons[Number(event.key) - 1].click();
   }
 });
 

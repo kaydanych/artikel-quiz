@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#f7f5ec">
   <meta name="description" content="Practice German noun genders with 300 shuffled nouns and optional English translations.">
   <title>Artikelquiz · der, die, das</title>
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="nouns.js?v=2" defer></script>
-  <script src="quiz.js?v=2" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="nouns.js?v=3" defer></script>
+  <script src="quiz.js?v=3" defer></script>
 </head>
 <body>
   <main class="shell">
@@ -23,7 +23,12 @@
           <span>Which article fits?</span>
           <span id="level" aria-label="Approximate vocabulary level"></span>
         </div>
-        <h2 id="noun" lang="de" tabindex="-1"></h2>
+        <div class="word">
+          <h2 id="noun" lang="de" tabindex="-1"></h2>
+          <div class="article-note" role="status">
+            <p id="explanation" hidden></p>
+          </div>
+        </div>
         <div class="hint">
           <button type="button" class="translation-button" aria-expanded="false" aria-controls="translation">
             Show translation
@@ -39,11 +44,8 @@
       </div>
 
       <div class="result-row">
-        <div class="feedback" role="status">
-          <p id="feedback"></p>
-          <p id="explanation" hidden></p>
-        </div>
-        <button type="button" id="next" hidden>Next noun <span aria-hidden="true">→</span></button>
+        <p id="feedback" role="status"></p>
+        <button type="button" id="next" aria-keyshortcuts="ArrowRight" title="Next noun (Right Arrow)" hidden>Next noun <span aria-hidden="true">→</span></button>
       </div>
     </section>
     <noscript>Enable JavaScript to play the quiz.</noscript>
