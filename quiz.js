@@ -85,7 +85,15 @@ for (const button of answerButtons) {
 nextButton.addEventListener('click', () => nextNoun({ moveFocus: true }));
 
 document.addEventListener('keydown', (event) => {
-  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.repeat) return;
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+
+  if (event.key === ' ') {
+    event.preventDefault();
+    if (!event.repeat) translationButton.click();
+    return;
+  }
+
+  if (event.repeat) return;
 
   if (answered && event.key === 'ArrowRight') {
     event.preventDefault();

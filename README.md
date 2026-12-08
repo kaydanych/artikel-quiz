@@ -8,7 +8,7 @@ The quiz shuffles the whole deck on each visit and reshuffles after you see ever
 
 ## Play locally
 
-Open `index.html` in a browser. Use the buttons or keys **1**, **2**, and **3** to answer. After answering, select **Next noun** or press **Right Arrow** to continue.
+Open `index.html` in a browser. Use the buttons or keys **1**, **2**, and **3** to answer. Press **Space** to show or hide the translation. After answering, select **Next noun** or press **Right Arrow** to continue.
 
 ## Hosting
 
