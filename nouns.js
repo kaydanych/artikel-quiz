@@ -328,7 +328,7 @@ Recht|right or law|Recht in the sense of a right or law is an abstract noun with
 Risiko|risk|Risiko has a fixed neuter gender. Its meaning offers little help in predicting the article. Learn it in the phrase das größte Risiko.
 Schicksal|fate|Fate is an abstract idea, and Schicksal has a fixed neuter gender. Remember das gemeinsame Schicksal.
 Urteil|judgment or verdict|A judgment or verdict is a result, and Urteil has a fixed neuter gender. Remember das endgültige Urteil.
-Verfahren|procedure|Verfahren has the form of the infinitive verfahren and is neuter. Remember das neue Verfahren.
+Verfahren|procedure|A procedure is an abstract way of doing something. Verfahren comes from the infinitive verfahren (“to proceed”). When an infinitive is used as a noun, it takes das, as in vorgehen → das Vorgehen. Similar meanings can have other articles: die Methode, der Ablauf.
 Verhältnis|relationship or ratio|The suffix -nis often forms abstract nouns, with both feminine and neuter examples such as die Kenntnis and das Erlebnis. Learn this one as das Verhältnis.
 Vorhaben|plan or undertaking|The verb vorhaben means to intend or plan. The identical infinitive can be used as a noun, and that construction gives das Vorhaben.
 Wissen|knowledge|Wissen is the verb wissen used as a noun, so it takes das. Knowledge is abstract, and the infinitive form supplies the decisive clue.
