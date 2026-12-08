@@ -186,7 +186,7 @@ Feierabend|end of the workday|The final part is der Abend. In a compound like th
 Fortschritt|progress|The final part is der Schritt. In a compound like this, that part determines the gender of the whole word, giving der Fortschritt.
 Hinweis|hint or notice|Hinweis comes from hinweisen. Learn it in the phrase der wichtige Hinweis.
 Inhalt|content|Inhalt has a fixed masculine gender. Its meaning offers little help in predicting the article. Learn it in the phrase der genaue Inhalt.
-Lärm|noise|Lärm is something you hear, and this noun is masculine. Sounds span all three genders: der Lärm, die Musik, das Geräusch. Learn der ständige Lärm as a unit.
+Lärm|noise|Lärm historically developed from a shortened form of der Alarm. That gives you a word-family cue. Sounds span all three genders: der Lärm, die Musik, das Geräusch.
 Lebenslauf|CV|The final part is der Lauf. In a compound like this, that part determines the gender of the whole word, giving der Lebenslauf.
 Mangel|shortage or deficiency|Mangel has a fixed masculine gender. Its meaning offers little help in predicting the article. Learn it in the phrase der akute Mangel.
 Rabatt|discount|Rabatt has a fixed masculine gender. Its meaning offers little help in predicting the article. Learn it in the phrase der volle Rabatt.
