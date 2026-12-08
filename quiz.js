@@ -7,6 +7,7 @@ const translationButton = document.querySelector('.translation-button');
 const translation = document.querySelector('#translation');
 const answerButtons = [...document.querySelectorAll('[data-article]')];
 const feedback = document.querySelector('#feedback');
+const explanation = document.querySelector('#explanation');
 const nextButton = document.querySelector('#next');
 
 let deck = [];
@@ -37,6 +38,8 @@ function nextNoun({ moveFocus = false } = {}) {
   translationButton.textContent = 'Show translation';
   translationButton.setAttribute('aria-expanded', 'false');
   feedback.replaceChildren();
+  explanation.hidden = true;
+  explanation.textContent = '';
   nextButton.hidden = true;
 
   for (const button of answerButtons) {
@@ -62,6 +65,8 @@ function checkAnswer(article) {
   solution.lang = 'de';
   solution.textContent = current.article + ' ' + current.word;
   feedback.replaceChildren(article === current.article ? 'Correct! ' : 'The answer is ', solution, '.');
+  explanation.textContent = current.explanation;
+  explanation.hidden = false;
   nextButton.hidden = false;
   nextButton.focus();
 }

@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#f7f5ec">
   <meta name="description" content="Practice German noun genders with 300 shuffled nouns and optional English translations.">
   <title>Artikelquiz · der, die, das</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="nouns.js" defer></script>
-  <script src="quiz.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="nouns.js?v=2" defer></script>
+  <script src="quiz.js?v=2" defer></script>
 </head>
 <body>
   <main class="shell">
@@ -39,7 +39,10 @@
       </div>
 
       <div class="result-row">
-        <p id="feedback" role="status"></p>
+        <div class="feedback" role="status">
+          <p id="feedback"></p>
+          <p id="explanation" hidden></p>
+        </div>
         <button type="button" id="next" hidden>Next noun <span aria-hidden="true">→</span></button>
       </div>
     </section>

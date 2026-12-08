@@ -148,15 +148,22 @@ kbd {
 .result-row {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   gap: .65rem 1rem;
   min-height: 4.4rem;
-  padding-top: .55rem;
+  padding-top: .8rem;
 }
 
 #feedback {
   margin: 0;
   font-size: .93rem;
+}
+
+#explanation {
+  margin: .35rem 0 0;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.45;
 }
 
 #next {
@@ -179,4 +186,9 @@ kbd {
 
 @media (pointer: coarse) {
   kbd { display: none; }
+}
+
+@media (max-width: 32rem) {
+  .result-row { flex-direction: column; }
+  #next { align-self: flex-end; }
 }
